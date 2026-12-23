@@ -1,4 +1,4 @@
-# Flight Data Analysis using SQL
+# SQL Date-Time Case Study on Flight Data
 
 A date and time case study on flight data using MySQL. It answers 17 questions on flight traffic, ticket prices and journey durations.
 
